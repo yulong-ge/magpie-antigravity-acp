@@ -3,7 +3,7 @@
   "version": "0.3.1",
   "description": "Magpie provider backed by Google's official Antigravity ACP runtime",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "./opencode.mjs",
   "exports": { ".": "./opencode2.mjs" },
   "keywords": ["magpie-plugin", "opencode-plugin", "antigravity", "acp"],
