@@ -1,5 +1,7 @@
 # Magpie Antigravity ACP provider
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 This package exposes every model advertised by the installed Google Antigravity
 CLI to Magpie. The model list is read from the official ACP `session/new`
 response, and requests are sent to the official `agy acp` executable over its
@@ -61,3 +63,7 @@ returned these exact selections for the logical model `gemini-4-argon`:
 The same ACP session advertised 5 logical models after grouping 13 exact model
 IDs. Each model declares text/image input, a 1,048,576 token context, a 65,535
 token output limit, and reasoning support.
+
+## License
+
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT + NO CLAUDE License.
